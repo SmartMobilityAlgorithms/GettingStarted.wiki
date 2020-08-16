@@ -3,3 +3,18 @@ Welcome to the GettingStarted wiki!
 # Points of Interest (POIs)
 * [Factory POI](http://www.poi-factory.com/)
 * [Google Places](https://cloud.google.com/maps-platform/places/)
+
+
+# Simulated Annealing
+* [Simulated Annealing](http://www.mit.edu/~dbertsim/papers/Optimization/Simulated%20annealing.pdf)
+
+# Genetic Algorithms
+
+
+# Particle Swarm Optimization
+* [Particle Swarm Optimization](http://www.swarmintelligence.org/)
+* [Particle Swarm Central](http://www.particleswarm.info/)
+
+# Ant-Colony Optimization
+* [Ant Colony Optimization](http://iridia.ulb.ac.be/~mdorigo/ACO/ACO.html)
+
