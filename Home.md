@@ -9,7 +9,7 @@ Welcome to the GettingStarted wiki!
 * [Simulated Annealing](http://www.mit.edu/~dbertsim/papers/Optimization/Simulated%20annealing.pdf)
 
 # Genetic Algorithms
-
+* [Non dominated sorting genetic algorithm (NSGA-II)](https://www.iitk.ac.in/kangal/Deb_NSGA-II.pdf)
 
 # Particle Swarm Optimization
 * [Particle Swarm Optimization](http://www.swarmintelligence.org/)
