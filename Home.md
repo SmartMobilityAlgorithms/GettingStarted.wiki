@@ -1,4 +1,4 @@
-This pages contain important resources relevant to the materials covered in the course and in this repo.
+This page contains important resources relevant to the materials covered in the course and in this repo.
 
 # Maps and Geospatial Data
 * [OpenStreetMap](https://www.openstreetmap.org/#map=3/71.34/-96.82)
