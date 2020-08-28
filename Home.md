@@ -4,6 +4,7 @@ This page contains important resources relevant to the materials covered in the 
 * [OpenStreetMap](https://www.openstreetmap.org/#map=3/71.34/-96.82)
 * [Google Maps Platform](https://cloud.google.com/maps-platform/)
 * [Here Maps for Developers](https://developer.here.com/products/here-sdk)
+* [OpenTripPlanner](https://wiki.openstreetmap.org/wiki/OpenTripPlanner)
 
 
 # Points of Interest (POIs)
