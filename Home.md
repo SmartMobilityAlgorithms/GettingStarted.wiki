@@ -2,6 +2,11 @@ This page contains important resources relevant to the materials covered in the 
 
 # Maps and Geospatial Data
 * [OpenStreetMap](https://www.openstreetmap.org/#map=3/71.34/-96.82)
+* [OpenStreetMap Wikipedia](https://en.wikipedia.org/wiki/OpenStreetMap)
+* [OpenStreetMap Wiki](https://wiki.openstreetmap.org/wiki/Main_Page)
+* [OpenStreetMap Statistics](https://wiki.openstreetmap.org/wiki/Stats)
+* [OSM XML](https://wiki.openstreetmap.org/wiki/OSM_XML)
+* [OpenStreetMap Map Features](https://wiki.openstreetmap.org/wiki/Map_Features)
 * [Google Maps Platform](https://cloud.google.com/maps-platform/)
 * [Here Maps for Developers](https://developer.here.com/products/here-sdk)
 * [OpenTripPlanner](https://wiki.openstreetmap.org/wiki/OpenTripPlanner)
