@@ -10,6 +10,7 @@ This page contains important resources relevant to the materials covered in the 
 * [overpass turbo](https://overpass-turbo.eu/)
 * [Google Maps Platform](https://cloud.google.com/maps-platform/)
 * [Here Maps for Developers](https://developer.here.com/products/here-sdk)
+* [Online Routing Services and Software](https://wiki.openstreetmap.org/wiki/Routing/online_routers)
 * [OpenTripPlanner](https://wiki.openstreetmap.org/wiki/OpenTripPlanner)
 
 
