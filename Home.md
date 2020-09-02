@@ -10,6 +10,7 @@ This page contains important resources relevant to the materials covered in the 
 * [overpass turbo](https://overpass-turbo.eu/)
 * [Overpass API](http://overpass-api.de/)
 * [MapRoulette](https://maproulette.org/)
+* [ArcMap](https://desktop.arcgis.com/en/arcmap/)
 * [Mapbox Studio](https://www.mapbox.com/mapbox-studio)
 * [Google Maps Platform](https://cloud.google.com/maps-platform/)
 * [Here Maps for Developers](https://developer.here.com/products/here-sdk)
