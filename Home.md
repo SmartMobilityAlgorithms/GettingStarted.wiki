@@ -8,6 +8,7 @@ This page contains important resources relevant to the materials covered in the 
 * [OSM XML](https://wiki.openstreetmap.org/wiki/OSM_XML)
 * [OpenStreetMap Map Features](https://wiki.openstreetmap.org/wiki/Map_Features)
 * [overpass turbo](https://overpass-turbo.eu/)
+* [MapRoulette](https://maproulette.org/)
 * [Google Maps Platform](https://cloud.google.com/maps-platform/)
 * [Here Maps for Developers](https://developer.here.com/products/here-sdk)
 * [Online Routing Services and Software](https://wiki.openstreetmap.org/wiki/Routing/online_routers)
